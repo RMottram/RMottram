@@ -8,4 +8,4 @@ Computer Science graduate from the University of Lincoln with an MSc by Research
 - 🎮 Favourite game franchise is Zelda
 - 🔴 The Pokémon that is always in my party is Umbreon
 - 😋 My go to food is Pizza!
-- 📡 Find me at [LinkedIn](www.linkedin.com/in/ryan-mottram/) && [Instagram]((https://www.instagram.com/ryanmottz.dev?dmpr=NDJhMGU4ZWhwMHlx&utm_source=qr)) && [my portfolio](https://rmottram.github.io)
+- 📡 Find me at [LinkedIn](www.linkedin.com/in/ryan-mottram/) && [Instagram](https://www.instagram.com/ryanmottz.dev?dmpr=NDJhMGU4ZWhwMHlx&utm_source=q) && [my portfolio](https://rmottram.github.io)
